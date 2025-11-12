@@ -1,0 +1,170 @@
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: #000;
+}
+
+a:hover {
+  color: #FFA827;
+  text-decoration: none;
+}
+
+.btn-a {
+  background: #FFA827;
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 21px;
+  height: 40px;
+  display: inline-flex;
+  color: #fff;
+}
+
+.btn-a:hover {
+  color: #9F2C2C;
+}
+
+.slick-arrow {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: rgba(217, 217, 217, 0.4);
+  z-index: 4;
+}
+
+.slick-arrow::before {
+  content: '';
+  width: 45px;
+  height: 45px;
+  opacity: 1;
+  color: #000;
+}
+
+.slick-next {
+  right: 30px;
+}
+
+.slick-next::before {
+  content: '\f178';
+  font-family: 'FontAwesome';
+}
+
+.slick-prev {
+  left: 30px;
+}
+
+.slick-prev::before {
+  content: '\f177';
+  font-family: 'FontAwesome';
+}
+
+.header-logo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 224/50;
+}
+
+.header-meta-top {
+  padding: 13px 0;
+  color: #9F2C2C;
+  display: flex;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  background: #FFEED4;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-meta-center {
+  background: #9F2C2C;
+  padding: 22px 0;
+}
+
+.header-list-page {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  align-items: center;
+}
+
+.header-list-page .item {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+@media (max-width: 575px) {
+  .header-meta-top {
+    font-size: 11px;
+  }
+  .header-meta-center {
+    padding: 18px 0;
+  }
+  .header .search-header {
+    display: none;
+    position: absolute;
+    width: 100%;
+    left: 0;
+  }
+  .header .btn-search-mb {
+    font-size: 24px;
+    color: #FFA827;
+    margin-left: auto;
+  }
+}
+
+.menu-header {
+  padding: 0;
+}
+
+.menu-header .main-menu {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.menu-header .nav-link {
+  padding: 0 !important;
+  font-size: 15px;
+  color: #9F2C2C;
+  font-weight: 700;
+}
+
+.header-menu {
+  padding: 14px 0;
+  box-shadow: 0px 4px 10px 0px #9F2C2C14;
+}
+
+.form-search {
+  position: relative;
+}
+
+.form-search input {
+  height: 40px;
+  border-radius: 21px;
+  background: #F8F8F8;
+  border: .8px solid #F8F8F8;
+}
+
+.form .btn-search {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 40px;
+  color: #9F2C2C;
+}
+
+/*# sourceMappingURL=maps/style.css.map */

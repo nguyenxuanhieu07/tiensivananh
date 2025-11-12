@@ -1,0 +1,20 @@
+.form {
+	&-search {
+		position: relative;
+
+		input {
+			height: 40px;
+			border-radius: 21px;
+			background: #F8F8F8;
+			border: .8px solid #F8F8F8;
+		}
+	}
+
+	.btn-search {
+		position: absolute;
+		right: 0;
+		top: 0;
+		height: 40px;
+		color: $color_main;
+	}
+}

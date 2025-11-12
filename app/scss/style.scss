@@ -1,0 +1,14 @@
+@import 'variable/variable';
+@import 'global';
+
+//component
+@import 'component/header';
+@import 'component/menu';
+@import 'component/footer';
+@import 'component/cta';
+@import 'component/form';
+
+//page
+@import 'page/homepage';
+
+@import 'page/reponsive';
