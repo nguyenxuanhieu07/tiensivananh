@@ -1,6 +1,10 @@
 @media (max-width:575px) {
 	.section-title {
 		font-size: 30px;
+
+		br {
+			display: none;
+		}
 	}
 
 	.section-number {
@@ -123,6 +127,7 @@
 	.section-mechanism {
 		margin-top: -40px;
 		padding-bottom: 25px;
+
 		.list-mechanism {
 			flex-wrap: wrap;
 
@@ -134,17 +139,175 @@
 
 		.box-bg {
 			.inner {
-				&-icon{
+				&-icon {
 					width: 40px;
 					height: 40px;
 				}
+
 				&-title {
 					font-size: 18px;
 				}
-				&-desc{
+
+				&-desc {
 					font-size: 15px;
 				}
 			}
 		}
+	}
+
+	.section-news {
+		padding: 25px 0;
+
+		.list-logo {
+
+			.slick-track {
+				left: -33%;
+			}
+		}
+	}
+
+	.r-md-3 {
+		row-gap: 30px;
+	}
+
+	.section-trip {
+		padding: 25px 0;
+
+		.nav-tabs {
+			overflow-y: hidden;
+			overflow-x: auto;
+			margin-bottom: 0;
+		}
+
+		.inner {
+			padding: 15px;
+		}
+	}
+
+	.box-mb-scroll {
+		overflow-y: hidden;
+		overflow-x: auto;
+		width: 100%;
+		max-height: 100%;
+		margin-bottom: 30px;
+	}
+
+	.section-enthusiasm {
+		padding: 25px 0;
+
+		.inner {
+			&-title {
+				font-size: 16px;
+			}
+
+			&-desc {
+				font-size: 15px;
+			}
+
+			&:not(:last-child) {
+				margin-bottom: 15px;
+			}
+		}
+	}
+
+	.section-story {
+		padding: 25px 0;
+	}
+
+	.section-quote {
+		width: 100%;
+	}
+
+	.section-procedure {
+		padding: 25px 0;
+
+		.list-procedure {
+			row-gap: 20px;
+
+			&::before {
+				content: '';
+				height: 80%;
+				width: 1px;
+				top: 50%;
+				left: 65px;
+				transform: translate(-50%, -50%);
+			}
+		}
+
+		.item {
+			flex-flow: row;
+		}
+
+		.step {
+			flex-shrink: 0;
+		}
+
+		.inner {
+			border-top: none;
+			border-left: 2px solid #9F2C2C;
+
+			&::before {
+				left: 0;
+				top: 50%;
+			}
+
+			&::after {
+				left: 0;
+				top: 50%;
+				width: 30px;
+				height: 1px;
+				transform: translate(-100%, -50%);
+			}
+		}
+	}
+
+	.box-cta {
+		flex-flow: column;
+	}
+
+	.section-contact {
+		padding-top: 25px;
+		padding-bottom: 50px;
+
+		.list-contact {
+			gap: 30px;
+		}
+
+		.inner {
+			&-icon {
+				width: 60px;
+			}
+
+		}
+	}
+
+	.section-video {
+		padding-top: 50px;
+		padding-bottom: 25px;
+	}
+
+	.slick {
+		&-next {
+			right: 0;
+
+		}
+
+		&-prev {
+			left: 0;
+
+		}
+	}
+
+	.section-post {
+		padding-bottom: 50px;
+		padding-top: 25px;
+	}
+
+	
+	.section-form {
+		background: url(/images/bg-form-mb.jpg) no-repeat;
+		background-size: cover;
+		background-position: center;
+		padding-bottom: 40px;
 	}
 }
